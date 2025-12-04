@@ -1,0 +1,5 @@
+print(3.25)
+print(3+7)
+print("hello world","from PRIME AI/ML")
+print("Hello Everyone today is a great day to learn Python!")
+print("hello karan \nmyself prince")

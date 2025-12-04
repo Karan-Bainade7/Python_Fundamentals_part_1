@@ -1,0 +1,5 @@
+print("Hello Everyone today is a great day to learn Python!")
+print("Let's write our first Python program.")
+print("Python is fun and easy to learn.")
+print("Happy coding!")
+print("Goodbye!")
